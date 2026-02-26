@@ -1,0 +1,17 @@
+<div class="chatbot-wrapper">
+
+    <div class="chatbot-header">
+        <span>MySite Assistant</span>
+    </div>
+
+    <div id="chatWindow" class="chat-window"></div>
+
+    <div class="chat-input">
+        <input type="text" id="userMessage" placeholder="Type your message..." />
+        <button type="button" onclick="sendMessage()">➤</button>
+    </div>
+
+</div>
+
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"/>
+<sly data-sly-call="${clientlib.all @ categories='mysite.site.chatbot'}"/>

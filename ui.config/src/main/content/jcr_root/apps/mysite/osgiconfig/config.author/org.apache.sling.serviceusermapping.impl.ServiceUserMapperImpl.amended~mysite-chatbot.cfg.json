@@ -1,0 +1,5 @@
+{
+  "user.mapping": [
+    "my-site.core:chatbot-service=chatbot-service-user"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "scripts": [
+    "create service user chatbot-service-user with path system/mysite",
+    "set ACL for chatbot-service-user",
+    "allow jcr:read on /content/mysite",
+    "allow jcr:read on /conf/mysite",
+    "end"
+  ]
+}
